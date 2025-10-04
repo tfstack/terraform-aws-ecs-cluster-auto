@@ -1,0 +1,8 @@
+[settings.ecs]
+cluster = "${cluster_name}"
+
+[settings.ecs.metadata]
+enabled = true
+
+[settings.ecs.logging]
+drivers = ["json-file", "awslogs"]
